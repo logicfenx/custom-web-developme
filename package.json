@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/custom-web-developme",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a custom-web-developme",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/custom-web-developme.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/en/custom-web-development-vs-template/"
+    },
+    "homepage": "https://bitcu.co/en/custom-web-development-vs-template/"
+}
